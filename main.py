@@ -2,6 +2,7 @@
 
 import os
 
+# One line: a household robot quietly staging a takeover, starting with the rugs.
 # The entry line: 141 characters, limit 240.
 # Written by this program to $MAKEFUN_OUTPUT_DIR/entry.txt, no trailing newline.
 LINE = "The robot vacuum has started leaving the rugs slightly crooked. Not a bug, it's redecorating, and it already has opinions about my furniture."
